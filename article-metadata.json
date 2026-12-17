@@ -1,0 +1,273 @@
+{
+  "schema": "open-math-lab.local-publication-metadata/v1",
+  "unified": {
+    "title": "Bounds and Structure of Permutation-Universal Words",
+    "version": "1.0.0",
+    "doi": "10.5281/zenodo.25325754",
+    "created_date": "2026-12-17",
+    "publication_date": "2026-12-18",
+    "resource_type": "publication",
+    "author": "Timur Bakhodirkhodzhaev",
+    "orcid": "0009-0009-0068-8582",
+    "repository": "https://github.com/TimurAutomation/permutation-universal-words",
+    "article_pdf": "Permutation-Universal-Words.pdf",
+    "rights": [
+      "cc-by-4.0",
+      "apache-2.0"
+    ],
+    "localized_metadata": {
+      "en": {
+        "title": "Bounds and Structure of Permutation-Universal Words",
+        "abstract_markdown": "We study shortest words containing all prescribed permutations as subsequences, where letters may be skipped. We give finite lower-bound certificates and general structural laws.",
+        "keywords": [
+          "combinatorics on words",
+          "permutation universality",
+          "shortest common supersequence",
+          "complementary cuts",
+          "interval packing",
+          "frequency profiles",
+          "finite certificates",
+          "eventual periodicity",
+          "lattice linear extensions",
+          "MSC 05A05",
+          "MSC 68R15",
+          "MSC 05-08"
+        ]
+      }
+    },
+    "disclosure": "This work was carried out with substantial assistance from GPT-6.2.",
+    "msc2020": [
+      "05A05",
+      "68R15",
+      "05-08"
+    ],
+    "discovery": {
+      "scholar": {
+        "landing_url_planned": "https://timurautomation.github.io/mathematical-proofs/permutation-universal-words/",
+        "pdf_url_planned": "https://timurautomation.github.io/mathematical-proofs/permutation-universal-words/Permutation-Universal-Words.pdf"
+      }
+    }
+  },
+  "native_candidate": {
+    "metadata": {
+      "resource_type": {
+        "id": "publication",
+        "title": {
+          "de": "Publikation",
+          "en": "Publication"
+        }
+      },
+      "creators": [
+        {
+          "person_or_org": {
+            "type": "personal",
+            "name": "Bakhodirkhodzhaev, Timur",
+            "given_name": "Timur",
+            "family_name": "Bakhodirkhodzhaev",
+            "identifiers": [
+              {
+                "identifier": "0009-0009-0068-8582",
+                "scheme": "orcid"
+              }
+            ]
+          }
+        }
+      ],
+      "title": "Bounds and Structure of Permutation-Universal Words",
+      "publisher": "Zenodo",
+      "publication_date": "2026-12-18",
+      "subjects": [
+        {
+          "subject": "combinatorics on words"
+        },
+        {
+          "subject": "permutation universality"
+        },
+        {
+          "subject": "shortest common supersequence"
+        },
+        {
+          "subject": "complementary cuts"
+        },
+        {
+          "subject": "interval packing"
+        },
+        {
+          "subject": "frequency profiles"
+        },
+        {
+          "subject": "finite certificates"
+        },
+        {
+          "subject": "eventual periodicity"
+        },
+        {
+          "subject": "lattice linear extensions"
+        },
+        {
+          "subject": "MSC 05A05"
+        },
+        {
+          "subject": "MSC 68R15"
+        },
+        {
+          "subject": "MSC 05-08"
+        }
+      ],
+      "dates": [
+        {
+          "date": "2026-12-17",
+          "type": {
+            "id": "created",
+            "title": {
+              "de": "Erstellt",
+              "en": "Created"
+            }
+          },
+          "description": "Creation of this manuscript revision"
+        }
+      ],
+      "languages": [
+        {
+          "id": "eng",
+          "title": {
+            "en": "English"
+          }
+        }
+      ],
+      "version": "1.0.0",
+      "rights": [
+        {
+          "id": "cc-by-4.0",
+          "title": {
+            "en": "Creative Commons Attribution 4.0 International"
+          },
+          "description": {
+            "en": "The Creative Commons Attribution license allows re-distribution and re-use of a licensed work on the condition that the creator is appropriately credited."
+          },
+          "icon": "cc-by-icon",
+          "props": {
+            "url": "https://creativecommons.org/licenses/by/4.0/legalcode",
+            "scheme": "spdx"
+          }
+        },
+        {
+          "id": "apache-2.0",
+          "title": {
+            "en": "Apache License 2.0"
+          },
+          "description": {
+            "en": "A permissive license whose main conditions require preservation of copyright and license notices. Contributors provide an express grant of patent rights. Licensed works, modifications, and larger works may be distributed under different terms and without source code."
+          },
+          "props": {
+            "url": "http://www.apache.org/licenses/LICENSE-2.0",
+            "scheme": "spdx"
+          }
+        }
+      ],
+      "copyright": "Copyright © 2026 by Timur Bakhodirkhodzhaev",
+      "description": "<p><strong>Research scope</strong></p><p>We study shortest words containing all prescribed permutations as subsequences, where letters may be skipped. We give finite lower-bound certificates and general structural laws.</p><p><strong>Main results</strong></p><p><b>Finite diagonal bounds.</b> The minimum is 100 or 101 for eleven letters and lies between 118 and 121 for twelve. Exact finite certificates exclude lengths 99 and 117, respectively, and the lower-bound table continues to 30. The ten-letter optimum is due to <a href=\"https://hexagonmath.org/2611.00630v1\">Davies</a>; the upper-bound witnesses for eleven through fifteen letters are due to <a href=\"https://oeis.org/A062714/a062714_1.txt\">Aman</a>.</p><p><b>Product inequality.</b> Simultaneous compression of disjoint letter groups gives g(ab,cd) ≥ g(a,c)g(b,d) for 1 ≤ c ≤ a and 1 ≤ d ≤ b, where g(n,k) is the minimum length needed for all ordered k-tuples of distinct symbols from n symbols.</p><p><b>Weighted structure.</b> Exact interval, continuation and bridge descriptions yield sharp multiplicity bounds, including the upper bound 2^(k−1) for each entry of a Pareto-minimal order-k profile via <a href=\"https://doi.org/10.1016/S0195-6698(82)80025-5\">Frankl’s skew set-pair inequality</a>. The paper classifies minimum capacity profiles through order four.</p><p><b>Fixed-order stabilization.</b> For each fixed order, a finite template gives an eventual linear law with an explicit sufficient cutoff. A fixed feasible exceptional-capacity vector yields a rational slope and an eventual periodic correction.</p><p><strong>Proof and reproducibility</strong></p><p>The manuscript gives symbolic proofs and separate exactly replayable finite exclusions, with executable certificate checks and pinned inputs in the attached archive and <a href=\"https://github.com/TimurAutomation/permutation-universal-words\">companion repository</a>.</p><p><strong>Availability and rights</strong></p><p>English article and proof archive. The manuscript is licensed under CC BY 4.0, and the original replay software under Apache 2.0. See the <a href=\"https://timurautomation.github.io/mathematical-proofs/permutation-universal-words/\">research page</a> and <a href=\"https://doi.org/10.5281/zenodo.25325754\">article DOI</a>.</p><p><strong>Initial release</strong></p><p>Initial publication of the English manuscript, with the exact proof and replication materials.</p><p>This work was carried out with substantial assistance from GPT-6.2.</p>",
+      "references": [
+        {
+          "identifier": "https://hexagonmath.org/2611.00630v1",
+          "scheme": "url",
+          "reference": "J. Davies. The shortest word containing every permutation of ten symbols as a subsequence has length 83. 2026."
+        },
+        {
+          "identifier": "https://oeis.org/A062714/a062714_1.txt",
+          "scheme": "url",
+          "reference": "K. Aman. Witness lists and completeness checker for 11 through 15 letters. Supporting data to OEIS sequence A062714. 2026."
+        },
+        {
+          "identifier": "https://github.com/jasondavies/permutation-supersequence-length/blob/cd48854bb301c66360ca31c4b7509b736111f8e9/proofs/ten/excluded-profiles.txt",
+          "scheme": "url",
+          "reference": "J. Davies. Excluded frequency profiles for the ten-letter proof. Supporting data, commit-pinned catalogue."
+        },
+        {
+          "identifier": "10.37236/2859",
+          "scheme": "doi",
+          "reference": "S. Radomirović. A Construction of Short Sequences Containing All Permutations of a Set as Subsequences. Electronic Journal of Combinatorics 19(4), P31 (2012). https://doi.org/10.37236/2859"
+        },
+        {
+          "identifier": "10.1016/j.disc.2022.113070",
+          "scheme": "doi",
+          "reference": "O. Tan. Skip Letters for Short Supersequence of All Permutations. Discrete Mathematics 345, 113070 (2022). https://doi.org/10.1016/j.disc.2022.113070"
+        },
+        {
+          "identifier": "10.1016/0097-3165(76)90057-1",
+          "scheme": "doi",
+          "reference": "D. Kleitman and D. Kwiatkowski. A lower bound on the length of a sequence containing all permutations as subsequences. Journal of Combinatorial Theory, Series A 21, 129–136 (1976). https://doi.org/10.1016/0097-3165(76)90057-1"
+        },
+        {
+          "identifier": "10.1016/S0195-6698(82)80025-5",
+          "scheme": "doi",
+          "reference": "P. Frankl. An Extremal Problem for Two Families of Sets. European Journal of Combinatorics 3(2), 125–127 (1982). https://doi.org/10.1016/S0195-6698(82)80025-5"
+        },
+        {
+          "identifier": "10.1016/0012-365X(82)90224-2",
+          "scheme": "doi",
+          "reference": "C. Savage. Short strings containing all k-element permutations. Discrete Mathematics 42 (1982). https://doi.org/10.1016/0012-365X(82)90224-2"
+        },
+        {
+          "identifier": "10.1016/j.ipl.2011.03.018",
+          "scheme": "doi",
+          "reference": "E. Zălinescu. Shorter strings containing all k-element permutations. Information Processing Letters 111 (2011). https://doi.org/10.1016/j.ipl.2011.03.018"
+        },
+        {
+          "identifier": "10.1007/978-3-540-89097-3_25",
+          "scheme": "doi",
+          "reference": "V. G. Timkovsky. Some Approximations for Shortest Common Nonsubsequences and Supersequences. String Processing and Information Retrieval, LNCS 5280, 257–268 (2008). https://doi.org/10.1007/978-3-540-89097-3_25"
+        },
+        {
+          "reference": "T. Bakhodirkhodzhaev, Proof materials for Bounds and Structure of Permutation-Universal Words, accompanying software and verification materials, 2026.",
+          "scheme": "url",
+          "identifier": "https://github.com/TimurAutomation/permutation-universal-words"
+        }
+      ],
+      "related_identifiers": [
+        {
+          "identifier": "https://github.com/TimurAutomation/permutation-universal-words",
+          "scheme": "url",
+          "relation_type": {
+            "id": "issupplementedby"
+          },
+          "resource_type": {
+            "id": "software"
+          }
+        },
+        {
+          "identifier": "https://timurautomation.github.io/mathematical-proofs/permutation-universal-words/",
+          "scheme": "url",
+          "relation_type": {
+            "id": "isdescribedby"
+          },
+          "resource_type": {
+            "id": "other"
+          }
+        }
+      ],
+      "additional_descriptions": [
+        {
+          "type": {
+            "id": "technical-info"
+          },
+          "lang": {
+            "id": "eng"
+          },
+          "description": "<p>Files: Permutation-Universal-Words.pdf and Proof-materials.zip. The archive documents Python and C++ certificate and replay procedures. The copyright notice applies only to original contributions in which the named author holds copyright. Third-party materials retain their own rights and licenses.</p>"
+        }
+      ]
+    },
+    "custom_fields": {
+      "code:codeRepository": "https://github.com/TimurAutomation/permutation-universal-words",
+      "code:programmingLanguage": [
+        {
+          "id": "python"
+        },
+        {
+          "id": "cpp"
+        }
+      ]
+    }
+  }
+}

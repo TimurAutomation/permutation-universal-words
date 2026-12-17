@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: If you use these proof materials, please cite the accompanying article.
+title: Proof materials for Bounds and Structure of Permutation-Universal Words
+type: software
+authors: &id001
+- family-names: Bakhodirkhodzhaev
+  given-names: Timur
+  orcid: https://orcid.org/0009-0009-0068-8582
+preferred-citation:
+  type: article
+  title: Bounds and Structure of Permutation-Universal Words
+  authors: *id001
+  version: 1.0.0
+  year: 2026
+  doi: 10.5281/zenodo.25325754
+  url: https://doi.org/10.5281/zenodo.25325754

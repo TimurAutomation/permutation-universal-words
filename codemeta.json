@@ -1,0 +1,22 @@
+{
+  "@context": "https://doi.org/10.5063/schema/codemeta-2.0",
+  "@type": "SoftwareSourceCode",
+  "name": "Verification materials for Bounds and Structure of Permutation-Universal Words",
+  "codeRepository": "https://github.com/TimurAutomation/permutation-universal-words",
+  "license": "https://www.apache.org/licenses/LICENSE-2.0",
+  "referencePublication": {
+    "@type": "ScholarlyArticle",
+    "name": "Bounds and Structure of Permutation-Universal Words",
+    "identifier": "10.5281/zenodo.25325754",
+    "url": "https://doi.org/10.5281/zenodo.25325754",
+    "version": "1.0.0",
+    "dateCreated": "2026-12-17",
+    "author": [
+      {
+        "@type": "Person",
+        "@id": "https://orcid.org/0009-0009-0068-8582",
+        "name": "Timur Bakhodirkhodzhaev"
+      }
+    ]
+  }
+}
