@@ -148,6 +148,44 @@
           }
         }
       ],
+      "related_identifiers": [
+        {
+          "identifier": "https://github.com/TimurAutomation/permutation-universal-words",
+          "scheme": "url",
+          "relation_type": {
+            "id": "issupplementedby",
+            "title": {
+              "de": "Wird ergänzt durch",
+              "en": "Is supplemented by"
+            }
+          },
+          "resource_type": {
+            "id": "software",
+            "title": {
+              "de": "Software",
+              "en": "Software"
+            }
+          }
+        },
+        {
+          "identifier": "https://timurautomation.github.io/mathematical-proofs/permutation-universal-words/",
+          "scheme": "url",
+          "relation_type": {
+            "id": "isdescribedby",
+            "title": {
+              "de": "Wird beschrieben von",
+              "en": "Is described by"
+            }
+          },
+          "resource_type": {
+            "id": "other",
+            "title": {
+              "de": "Sonstige",
+              "en": "Other"
+            }
+          }
+        }
+      ],
       "version": "1.0.0",
       "rights": [
         {
@@ -179,7 +217,25 @@
         }
       ],
       "copyright": "Copyright © 2026 by Timur Bakhodirkhodzhaev",
-      "description": "<p><strong>Research scope</strong></p><p>We study shortest words containing all prescribed permutations as subsequences, where letters may be skipped. We give finite lower-bound certificates and general structural laws.</p><p><strong>Main results</strong></p><p><em>Finite diagonal bounds.</em> The minimum is 100 or 101 for eleven letters and lies between 118 and 121 for twelve. Exact finite certificates exclude lengths 99 and 117, respectively, and the lower-bound table continues to 30. The ten-letter optimum is due to <a href=\"https://hexagonmath.org/2611.00630v1\">Davies</a>; the upper-bound witnesses for eleven through fifteen letters are due to <a href=\"https://oeis.org/A062714/a062714_1.txt\">Aman</a>.</p><p><em>Product inequality.</em> Simultaneous compression of disjoint letter groups gives g(ab,cd) ≥ g(a,c)g(b,d) for 1 ≤ c ≤ a and 1 ≤ d ≤ b, where g(n,k) is the minimum length needed for all ordered k-tuples of distinct symbols from n symbols.</p><p><em>Weighted structure.</em> Exact interval, continuation and bridge descriptions yield sharp multiplicity bounds, including the upper bound 2^(k−1) for each entry of a Pareto-minimal order-k profile via <a href=\"https://doi.org/10.1016/S0195-6698(82)80025-5\">Frankl’s skew set-pair inequality</a>. The paper classifies minimum capacity profiles through order four.</p><p><em>Fixed-order stabilization.</em> For each fixed order, a finite template gives an eventual linear law with an explicit sufficient cutoff. A fixed feasible exceptional-capacity vector yields a rational slope and an eventual periodic correction.</p><p><strong>Proof and reproducibility</strong></p><p>The manuscript gives symbolic proofs and separate exactly replayable finite exclusions, with executable certificate checks and pinned inputs in the attached archive and <a href=\"https://github.com/TimurAutomation/permutation-universal-words\">companion repository</a>.</p><p><strong>Availability and rights</strong></p><p>English article and proof archive. The manuscript is licensed under CC BY 4.0, and the original replay software under Apache 2.0. See the <a href=\"https://timurautomation.github.io/mathematical-proofs/permutation-universal-words/\">research page</a> and <a href=\"https://doi.org/10.5281/zenodo.25325754\">article DOI</a>.</p><p><strong>Initial release</strong></p><p>Initial publication of the English manuscript, with the exact proof and replication materials.</p><p>This work was carried out with substantial assistance from GPT-6.2.</p>",
+      "description": "<p><strong>Research scope</strong></p><p>We study shortest words containing all prescribed permutations as subsequences, where letters may be skipped. We give finite lower-bound certificates and general structural laws.</p><p><strong>Main results</strong></p><p><em>Finite diagonal bounds.</em> The minimum is 100 or 101 for eleven letters and lies between 118 and 121 for twelve. Exact finite certificates exclude lengths 99 and 117, respectively, and the lower-bound table continues to 30. The ten-letter optimum is due to <a href=\"https://hexagonmath.org/2611.00630v1\">Davies</a>; the upper-bound witnesses for eleven through fifteen letters are due to <a href=\"https://oeis.org/A062714/a062714_1.txt\">Aman</a>.</p><p><em>Product inequality.</em> Simultaneous compression of disjoint letter groups gives g(ab,cd) ≥ g(a,c)g(b,d) for 1 ≤ c ≤ a and 1 ≤ d ≤ b, where g(n,k) is the minimum length needed for all ordered k-tuples of distinct symbols from n symbols.</p><p><em>Weighted structure.</em> Exact interval, continuation and bridge descriptions yield sharp multiplicity bounds, including the upper bound 2^(k−1) for each entry of a Pareto-minimal order-k profile via <a href=\"https://doi.org/10.1016/S0195-6698(82)80025-5\">Frankl's skew set-pair inequality</a>. The paper classifies minimum capacity profiles through order four.</p><p><em>Fixed-order stabilization.</em> For each fixed order, a finite template gives an eventual linear law with an explicit sufficient cutoff. A fixed feasible exceptional-capacity vector yields a rational slope and an eventual periodic correction.</p><p><strong>Proof and reproducibility</strong></p><p>The manuscript gives symbolic proofs and separate exactly replayable finite exclusions, with executable certificate checks and pinned inputs in the attached archive and <a href=\"https://github.com/TimurAutomation/permutation-universal-words\">companion repository</a>.</p><p><strong>Availability and rights</strong></p><p>English article and proof archive. The manuscript is licensed under CC BY 4.0, and the original replay software under Apache 2.0. See the <a href=\"https://timurautomation.github.io/mathematical-proofs/permutation-universal-words/\">research page</a> and <a href=\"https://doi.org/10.5281/zenodo.25325754\">article DOI</a>.</p><p><strong>Initial release</strong></p><p>Initial publication of the English manuscript, with the exact proof and replication materials.</p><p>This work was carried out with substantial assistance from GPT-6.2.</p>",
+      "additional_descriptions": [
+        {
+          "description": "<p>Files: Permutation-Universal-Words.pdf and Proof-materials.zip. The archive documents Python and C++ certificate and replay procedures. The copyright notice applies only to original contributions in which the named author holds copyright. Third-party materials retain their own rights and licenses.</p>",
+          "type": {
+            "id": "technical-info",
+            "title": {
+              "de": "Technische Informationen",
+              "en": "Technical info"
+            }
+          },
+          "lang": {
+            "id": "eng",
+            "title": {
+              "en": "English"
+            }
+          }
+        }
+      ],
       "references": [
         {
           "identifier": "https://hexagonmath.org/2611.00630v1",
@@ -232,42 +288,9 @@
           "reference": "V. G. Timkovsky. Some Approximations for Shortest Common Nonsubsequences and Supersequences. String Processing and Information Retrieval, LNCS 5280, 257–268 (2008). https://doi.org/10.1007/978-3-540-89097-3_25"
         },
         {
-          "reference": "T. Bakhodirkhodzhaev, Proof materials for Bounds and Structure of Permutation-Universal Words, accompanying software and verification materials, 2026.",
-          "scheme": "url",
-          "identifier": "https://github.com/TimurAutomation/permutation-universal-words"
-        }
-      ],
-      "related_identifiers": [
-        {
           "identifier": "https://github.com/TimurAutomation/permutation-universal-words",
           "scheme": "url",
-          "relation_type": {
-            "id": "issupplementedby"
-          },
-          "resource_type": {
-            "id": "software"
-          }
-        },
-        {
-          "identifier": "https://timurautomation.github.io/mathematical-proofs/permutation-universal-words/",
-          "scheme": "url",
-          "relation_type": {
-            "id": "isdescribedby"
-          },
-          "resource_type": {
-            "id": "other"
-          }
-        }
-      ],
-      "additional_descriptions": [
-        {
-          "type": {
-            "id": "technical-info"
-          },
-          "lang": {
-            "id": "eng"
-          },
-          "description": "<p>Files: Permutation-Universal-Words.pdf and Proof-materials.zip. The archive documents Python and C++ certificate and replay procedures. The copyright notice applies only to original contributions in which the named author holds copyright. Third-party materials retain their own rights and licenses.</p>"
+          "reference": "T. Bakhodirkhodzhaev, Proof materials for Bounds and Structure of Permutation-Universal Words, accompanying software and verification materials, 2026."
         }
       ]
     },
@@ -275,10 +298,16 @@
       "code:codeRepository": "https://github.com/TimurAutomation/permutation-universal-words",
       "code:programmingLanguage": [
         {
-          "id": "python"
+          "id": "python",
+          "title": {
+            "en": "Python"
+          }
         },
         {
-          "id": "cpp"
+          "id": "c++",
+          "title": {
+            "en": "C++"
+          }
         }
       ]
     }
