@@ -44,7 +44,8 @@
         "landing_url_planned": "https://timurautomation.github.io/mathematical-proofs/permutation-universal-words/",
         "pdf_url_planned": "https://timurautomation.github.io/mathematical-proofs/permutation-universal-words/Permutation-Universal-Words.pdf"
       }
-    }
+    },
+    "updated_date": "2026-12-18"
   },
   "native_candidate": {
     "metadata": {
@@ -125,7 +126,18 @@
               "en": "Created"
             }
           },
-          "description": "Creation of this manuscript revision"
+          "description": "Original manuscript creation"
+        },
+        {
+          "date": "2026-12-18",
+          "type": {
+            "id": "updated",
+            "title": {
+              "en": "Updated",
+              "de": "Aktualisiert"
+            }
+          },
+          "description": "Editorial revision of the manuscript bibliography and its companion source citation"
         }
       ],
       "languages": [
