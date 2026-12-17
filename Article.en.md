@@ -2,6 +2,10 @@
 
 We study shortest words containing all prescribed permutations as subsequences, where letters may be skipped. We give finite lower-bound certificates and general structural laws.
 
+## Keywords
+
+combinatorics on words; permutation universality; shortest common supersequence; complementary cuts; interval packing; frequency profiles; finite certificates; eventual periodicity; lattice linear extensions; permutations.
+
 ## Main results
 
 ### 1. Bounds on the shortest universal word

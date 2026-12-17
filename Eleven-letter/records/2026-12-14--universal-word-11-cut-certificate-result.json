@@ -1,0 +1,87 @@
+{
+  "status": "PASS",
+  "cuts": [
+    {
+      "p": 28,
+      "q": 49,
+      "left": 52,
+      "right": 506,
+      "pairs": 26312
+    },
+    {
+      "p": 25,
+      "q": 52,
+      "left": 18,
+      "right": 1103,
+      "pairs": 19854
+    },
+    {
+      "p": 24,
+      "q": 53,
+      "left": 12,
+      "right": 1397,
+      "pairs": 16764
+    },
+    {
+      "p": 38,
+      "q": 39,
+      "left": 136,
+      "right": 182,
+      "pairs": 24752
+    },
+    {
+      "p": 36,
+      "q": 40,
+      "left": 71,
+      "right": 246,
+      "pairs": 17466
+    },
+    {
+      "p": 23,
+      "q": 54,
+      "left": 97,
+      "right": 509,
+      "pairs": 49373
+    },
+    {
+      "p": 22,
+      "q": 55,
+      "left": 75,
+      "right": 687,
+      "pairs": 51525
+    },
+    {
+      "p": 21,
+      "q": 56,
+      "left": 55,
+      "right": 920,
+      "pairs": 50600
+    }
+  ],
+  "total_pairs": 256646,
+  "controls": {
+    "w11_length": 101,
+    "w11_sha256_csv": "ae7378f9fc34ff4c8b46517dd99386dbd1e799bab206f4a379f9f63291a174fb",
+    "worst_latest_start": 1,
+    "single_deletion_failures": 101,
+    "last_deletion_missing_order": [
+      4,
+      1,
+      10,
+      9,
+      8,
+      7,
+      5,
+      2,
+      6,
+      11,
+      3
+    ],
+    "davies_real_cut": "PASS",
+    "boundary_capacity_survivors": "PASS",
+    "small_direct_controls": "PASS"
+  },
+  "negative_certificate_mutations": 3,
+  "certificate_sha256": "1e211915df79e256f866a4ca193199d8da373b5c1843a65941583fb04465c9dc",
+  "script_sha256": "748fa4b44eac782f7940967b9349eddce5a0d2c0d579dd0bcfeaf094a6bd1c23"
+}

@@ -29,9 +29,7 @@
           "finite certificates",
           "eventual periodicity",
           "lattice linear extensions",
-          "MSC 05A05",
-          "MSC 68R15",
-          "MSC 05-08"
+          "permutations"
         ]
       }
     },
@@ -112,6 +110,9 @@
         },
         {
           "subject": "MSC 05-08"
+        },
+        {
+          "subject": "permutations"
         }
       ],
       "dates": [
