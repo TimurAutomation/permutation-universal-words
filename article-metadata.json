@@ -45,7 +45,51 @@
         "pdf_url_planned": "https://timurautomation.github.io/mathematical-proofs/permutation-universal-words/Permutation-Universal-Words.pdf"
       }
     },
-    "updated_date": "2026-12-18"
+    "updated_date": "2026-12-18",
+    "theorems": [
+      {
+        "number": 1,
+        "title": "Diagonal bounds and open cases",
+        "page": 1,
+        "pdf_target": "Permutation-Universal-Words.pdf#page=1"
+      },
+      {
+        "number": 2,
+        "title": "Product under group compression",
+        "page": 5,
+        "pdf_target": "Permutation-Universal-Words.pdf#page=5"
+      },
+      {
+        "number": 3,
+        "title": "Uniform sharp frequency cap",
+        "page": 6,
+        "pdf_target": "Permutation-Universal-Words.pdf#page=6"
+      },
+      {
+        "number": 4,
+        "title": "Eventual linear law with explicit cutoff",
+        "page": 7,
+        "pdf_target": "Permutation-Universal-Words.pdf#page=7"
+      },
+      {
+        "number": 5,
+        "title": "Weighted interval representation",
+        "page": 9,
+        "pdf_target": "Permutation-Universal-Words.pdf#page=9"
+      },
+      {
+        "number": 6,
+        "title": "Pointed residual update and exact dominance",
+        "page": 10,
+        "pdf_target": "Permutation-Universal-Words.pdf#page=10"
+      },
+      {
+        "number": 7,
+        "title": "Exact bridge demand and rank",
+        "page": 10,
+        "pdf_target": "Permutation-Universal-Words.pdf#page=10"
+      }
+    ]
   },
   "native_candidate": {
     "metadata": {
