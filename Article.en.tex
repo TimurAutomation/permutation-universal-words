@@ -47,16 +47,30 @@ Suppose \(W\) is universal on its alphabet, \(x_i,x_{i+1}\) are consecutive occu
 \begin{proof}
 Otherwise, take an \(S\)-order absent from \(P_i\) and a \(T\)-order absent from \(Q_{i+1}\). In their concatenation with \(x\) between them, the \(S\)-order cannot be followed by any of the first \(i\) copies of \(x\), and the \(T\)-order cannot follow any later copy. This contradicts universality.
 \end{proof}
+{\textbf{Example.}} In the following cut, take \(S=\{a,b\}\) and \(T=\{c,d\}\):
+\[
+ W=\underbrace{\mathrm{ba}}_{P_1}\;\mathrm{x}\;\mathrm{a}\;\mathrm{x}\;
+       \underbrace{\mathrm{cd}}_{Q_2}.
+\]
+The demand \(\mathrm{abxdc}\) cannot use the first \(\mathrm{x}\), since \(P_1\) misses \(\mathrm{ab}\), or the second, since \(Q_2\) misses \(\mathrm{dc}\).
+
 The same missing-order argument gives a necessary composition test across a cut \(AB\) without a distinguished separator. This test remains necessary when applied recursively to contiguous intervals. A survivor of either test is not a construction.
 
 \Needspace{5\baselineskip}
 \section{Excluding length 99}
-The proof archive supplies the finite reduction, interval proof trees, and replay inputs in its eleven-letter directory. The argument proceeds as follows.
+The proof archive supplies the reduction, interval proof trees, and replay inputs. The two rows below count different objects: the ten orbits all need the same frequency obstruction.
+\[
+ \begin{array}{r@{\ :\quad}l}
+  \text{Endpoint assignments} & 218\ \longrightarrow\ 28\ \longrightarrow\ 10\ \text{orbits}\\
+  \text{Seven-letter classes}  & 22=16\ \text{hereditary rejections}+6\ \text{RUP refutations}.
+ \end{array}
+\]
 \begin{enumerate}
 \item Choose a letter whose first occurrence is last among the eleven first occurrences. Universality after its first occurrence requires a ten-letter projection of length at least \(f(10)=83\). The endpoint, adjacent-cut and frequency restrictions carried out in the eleven-letter proof package reduce the possible gap lengths to six reversal classes, with the pivot occurring six times.
 \item The joint count enumeration keeps simultaneous assignments on the actual alphabet; it does not relabel the two cuts independently. The associated interval proof trees rule out 190 of 218 endpoint assignments. The remaining 28 assignments reduce to ten orbits under simultaneous relabeling and reversal, all with five successive gaps of lengths \(15,15,13,15,15\).
 \item On the cut between the second and third pivot occurrences, each of the ten orbits has a three-letter set on the left with multiplicities \((2,2,2)\) and on the complementary right side the seven-letter vector \((4,4,6,6,6,6,7)\). The left fails because \(f(3)=7\). The right fails by the next lemma. Davies already catalogued this seven-letter vector as forbidden in the supporting data for his ten-letter proof \cite{daviesprofiles}. We give an independent proof for this vector; the new bound follows by using it in the complete exclusion of length 99.
 \end{enumerate}
+\Needspace{9\baselineskip}
 \begin{lemma}[Seven-letter frequency obstruction]
 No universal word on seven letters has the multiplicities
 \[ (4,4,6,6,6,6,7). \]
@@ -91,11 +105,11 @@ Another strengthening strips both ends. If an initial block of \(P\) misses an o
 For a proposed length \(N\) let \(x\) be the latest first label, with \(r\) copies, \(t=N-r\), \(m=n-1\), and \(B\) any certified lower bound for \(g(m,k-1)\). Write \(p_i\) for nonpivot tokens before copy \(i\). Then \(m\le p_1\le t-B\), \(p_r\ge B\), and each adjacent pair gives a cut of budgets \((p_i,t-p_{i+1})\). If a nonincreasing lower function \(A\) bounds the second budget from the first, the largest possible prefix budget at the next step is at most \(t-A(p_i)\). The actual opening prefix covers all letters, so the singleton inequality is used there without the omission alternative; an exact permutation opening also forces suffix coverage on all \((k-3)\)-sets for \(k\ge3\). Reverse bounds, a common pivot when forced by multiplicity, and the stripping inequality strengthen this reach test. Failure for every \(r\) excludes \(N\) and all shorter lengths by padding. The evidence map identifies the precise executable recurrence and its independently traversed finite output.
 
 \section{Excluding length 117 on twelve letters}
-Suppose \(W\) were universal on twelve letters with length 117. The complete-cover reach test forces its latest first pivot \(x\) to appear six times. The part before its first appearance has at least eleven nonpivot tokens, and the projected suffix must have length at least 100. Equality forces an exact opening cover and an actual universal eleven-letter projection of length 100. An arbitrary letter in a universal eleven-letter word of length 100 also has multiplicity at least six. Indeed, for a proposed count \(r=1,\ldots,5\), the first nonpivot prefix is at most \(100-r-83\), and the last must be at least \(83\). With the strengthened cuts described below, forward propagation gives respective last-prefix upper bounds \(16,35,52,68,82\). No assumption about which letter appears latest is used in this count. Hence every other label appears at least seven times in \(W\). Applying the six-copy conclusion in reverse identifies the same pivot \(x\) at the terminal cover.
+\textbf{The first pivot.} In a universal twelve-letter word \(W\) of length 117, the complete-cover reach test forces the latest first pivot \(x\) to occur six times. The part before its first appearance has at least eleven nonpivot tokens, and the projected suffix must have length at least 100. Equality forces an exact opening cover and an actual universal eleven-letter projection of length 100. An arbitrary letter in a universal eleven-letter word of length 100 also has multiplicity at least six. Indeed, for a proposed count \(r=1,\ldots,5\), the first nonpivot prefix is at most \(100-r-83\), and the last must be at least \(83\). With the strengthened cuts described below, forward propagation gives respective last-prefix upper bounds \(16,35,52,68,82\). No assumption about which letter appears latest is used in this count. Hence every other label appears at least seven times in \(W\). Applying the six-copy conclusion in reverse identifies the same pivot \(x\) at the terminal cover.
  
-Erase \(x\), leaving 111 symbols, with both its first and last 100 symbols universal on eleven. Let \(y\) be the latest first symbol in the first projected word of length 100. It occurs six or seven times there, by the minimum-six check and the need for a ten-letter suffix of length 83. The terminal cover contributes one more copy. Therefore the relative \(x,y\) order starts \(yx\), ends \(xy\), and has six \(x\)'s and seven or eight \(y\)'s. There are exactly \(\binom{9}{4}+\binom{10}{4}=336\) such orders.
+Erase \(x\), leaving 111 symbols, with both its first and last 100 symbols universal on eleven. \textbf{Relative pivot orders.} Let \(y\) be the latest first symbol in the first projected word of length 100. It occurs six or seven times there, by the minimum-six check and the need for a ten-letter suffix of length 83. The terminal cover contributes one more copy. Therefore the relative \(x,y\) order starts \(yx\), ends \(xy\), and has six \(x\)'s and seven or eight \(y\)'s. There are exactly \(\binom{9}{4}+\binom{10}{4}=336\) such orders.
 
-For each order, use a single monotone vector of numbers of high-letter tokens before the rare tokens in \(W\). Enforce individual \(x\) and \(y\) cuts, the cuts between consecutive nondominated \(xy\) and \(yx\) embedding windows, and actual cuts in both overlapping universal projections. A minimal middle window can be used without shrinking the available outer prefix or suffix, so the same missing-order argument proves these composite cuts. To strengthen a budget cut on \(m\) labels, the verifier uses necessary count constraints. If both sides have length below \(f(m-1)\), neither can omit a label. For a feasible capacity list, projecting to subsets preserves feasibility. The latest-first argument among any designated set deletes one of its letters and at least one of every other designated letter; the compression argument below gives a further necessary quotient test. The seven-letter obstruction applies to any projection whose sorted counts it dominates. For the rectangle tests it suffices to align the two sorted lists increasingly: if swapping an inversion made a pair of complementary demands fail, move the worsened right-side index to its partner in the original alignment and, if necessary, swap the left-side index back. The right capacity is restored to the same value and the left capacity can only decrease. Thus every failed pair after sorting also implies an original failed pair. The archive's separate ascending-partition checker verifies the budget exclusions used below, without using the candidate length-100 frontier.
+\textbf{Shared-vector check.} For each order, use one monotone vector counting high-letter tokens before each rare token in \(W\). Enforce individual \(x\) and \(y\) cuts, the cuts between consecutive nondominated \(xy\) and \(yx\) embedding windows, and actual cuts in both overlapping universal projections. A minimal middle window can be used without shrinking the available outer prefix or suffix, so the same missing-order argument proves these composite cuts. To strengthen a budget cut on \(m\) labels, the verifier uses necessary count constraints. If both sides have length below \(f(m-1)\), neither can omit a label. For a feasible capacity list, projecting to subsets preserves feasibility. The latest-first argument among any designated set deletes one of its letters and at least one of every other designated letter; the compression argument below gives a further necessary quotient test. The seven-letter obstruction applies to any projection whose sorted counts it dominates. For the rectangle tests it suffices to align the two sorted lists increasingly: if swapping an inversion made a pair of complementary demands fail, move the worsened right-side index to its partner in the original alignment and, if necessary, swap the left-side index back. The right capacity is restored to the same value and the left capacity can only decrease. Thus every failed pair after sorting also implies an original failed pair. The archive's separate ascending-partition checker verifies the budget exclusions used below, without using the candidate length-100 frontier.
 
 A cut at two rare tokens furnishes a condition of the form \(C_m(h_i+a,b-h_j)\), where \(C_m\) records necessary two-budget possibilities. Propagate upper bounds and independently propagate lower bounds in the same vector; the accompanying calculation regenerates all 336 assignments and finds no survivor. Testing weaker scalar constraints leaves three orders, which is a control for the stronger exact cut inputs, not evidence for a word. This argument excludes 117, not 118. Inductively using the 100 and 118 seeds in the recurrence gives the lower column below.
 
@@ -118,11 +132,32 @@ A cut at two rare tokens furnishes a condition of the form \(C_m(h_i+a,b-h_j)\),
 For the upper column beyond 15 use the constructions of Radomirović and Tan \cite{rado,tan}. The asymptotic relation \(f(n)/n^2\to1\) follows from the historical lower estimate of Kleitman and Kwiatkowski and the constructive upper bounds \cite{kk,tan}. Neither that relation nor the fixed-order theorem below gives an exact diagonal formula.
 
 \section{Simultaneous compression and a product inequality}
+\Needspace{9\baselineskip}
 \begin{theorem}[Product under group compression]
 If \(1\le c\le a\), \(1\le d\le b\), then \(g(ab,cd)\ge g(a,c)g(b,d)\). In particular \(f(ab)\ge f(a)f(b)\).
 \end{theorem}
 \begin{proof}
 Fix a group \(G\). For each pair of concrete compatible outside words \(L,R\), consider the demands \(LUR\), where \(U\) is any ordered \(c\)-tuple of distinct labels of \(G\). These outside words come from the specified group blocks, so no \(G\)-labels occur in either. Let \(e\) be the earliest finishing position of \(L\), and \(s\) the latest starting position of \(R\) (use the outer boundaries for empty words). Every choice of \(U\) embeds entirely in \((e,s)\). The intervals for all demands can be stabbed simultaneously in original token coordinates. The greedy earliest-right-end algorithm chooses as many hitting positions as a maximum disjoint interval family. In each selected disjoint interval the original word uses at least \(g(|G|,c)\) group tokens. The interval family is considered on the ordered positions of the \(G\)-tokens, and each hit replaces its selected token by a dummy. Deleting all other tokens of \(G\) satisfies every compressed demand \(LXR\), where \(X\) denotes the new dummy, and uses at most the original group token count divided by \(g(|G|,c)\). Outside labels remain in order, and demands not involving the group are unchanged.
+
+The symbols in Fig.~\ref{fig:group-compression} represent blocks of a demand, not contiguous substrings of the original word. The boundary positions come from the fixed outside words.
+
+\begin{figure}[htbp]
+\centering
+\renewcommand{\arraystretch}{1.2}
+\begin{tabular}{rccc}
+                  & left outside word & group $G$ & right outside word\\
+Original demand   & $L$               & $U$ (ordered $c$-tuple) & $R$\\
+Compressed demand & $L$               & $X$ (one dummy) & $R$
+\end{tabular}
+\[
+  \underbrace{\vphantom{\big|}L}_{\text{earliest finish at }e}
+  \quad e\ \big|\ \underbrace{\hspace{4ex}U\hspace{4ex}}_{\text{one embedding in }(e,s)}
+  \ \big|\ s\quad
+  \underbrace{\vphantom{\big|}R}_{\text{latest start at }s}
+\]
+\caption{Compressing one group. For each fixed pair of outside words, every required group order can be embedded inside the same window. A retained group token in that window supplies the dummy \(X\).}
+\label{fig:group-compression}
+\end{figure}
  
 Partition the alphabet into \(b\) groups of size \(a\). Compress successively, preserving every demand formed by concatenating, in any group order, a block from each of \(d\) distinct groups. A block is an ordered \(c\)-tuple for an uncompressed group and its dummy for a previously compressed group. The resulting dummy word is \(d\)-complete and has length at most \(|W|/g(a,c)\). This yields the inequality. The same disjoint-interval argument with different orders \(c_I\) in different intervals gives \(\sum_I g(|H|,\min(c_I,|H|))\) as a lower bound on the token budget of any fixed subset \(H\subseteq G\).
 \end{proof}
@@ -131,16 +166,33 @@ Partition the alphabet into \(b\) groups of size \(a\). Compress successively, p
 
 \section{Sharp frequency and block laws}
 A capacity vector is feasible if some \(k\)-complete word uses no letter more often than its assigned capacity. It is Pareto-minimal if no smaller coordinate vector is feasible. A minimum for strictly positive letter costs has such a profile.
+\Needspace{9\baselineskip}
 \begin{theorem}[Uniform sharp frequency cap]
 For every \(n\ge k\ge1\), every Pareto-minimal profile has every entry at most \(2^{k-1}\), and this cap is attained.
 \end{theorem}
 \begin{proof}
-Erase a selected letter \(x\) and fix the remaining skeleton. For each disjoint pair \(A,B\) of total size \(k-1\), insert \(x\) between the worst earliest endpoint of an \(A\)-order and the worst latest start of a \(B\)-order. The interval is nonempty because the skeleton covers every \((k-1)\)-order. Stabbing all these intervals is necessary and sufficient for all demands containing \(x\). Intervals in a disjoint packing with fixed \(|A|=i\) meet the one-sided skew set-pair hypothesis of Frankl \cite{frankl}: for a later interval and an earlier one, the later left set must intersect the earlier right set, since otherwise the concatenated adverse orders would be present in the skeleton. Over a rational vector space of dimension \(k-1\), assign the letters Vandermonde vectors and wedge the \(i\) left vectors. Pair with the wedges of the complementary right vectors. The pairing matrix is triangular with nonzero diagonal, so there are at most \(\binom{k-1}{i}\) intervals of this size. The same count is immediate when \(i=0\) or \(k-1\). Greedy stabbing now changes only the count of \(x\) and uses at most the sum \(2^{k-1}\).
+Erase a selected letter \(x\) and fix the remaining skeleton. For each disjoint pair \(A,B\) of total size \(k-1\), insert \(x\) between the worst earliest endpoint of an \(A\)-order and the worst latest start of a \(B\)-order. The interval is nonempty because the skeleton covers every \((k-1)\)-order. Stabbing all these intervals is necessary and sufficient for all demands containing \(x\).
+
+Intervals in a disjoint packing with fixed \(|A|=i\) meet the one-sided skew set-pair hypothesis of Frankl \cite{frankl}: for a later interval and an earlier one, the later left set must intersect the earlier right set, since otherwise the concatenated adverse orders would be present in the skeleton.
+
+Over a rational vector space of dimension \(k-1\), assign the letters Vandermonde vectors and wedge the \(i\) left vectors. Pair with the wedges of the complementary right vectors. The pairing matrix is triangular with nonzero diagonal, so there are at most \(\binom{k-1}{i}\) intervals of this size. The same count is immediate when \(i=0\) or \(k-1\). Greedy stabbing now changes only the count of \(x\) and uses at most the sum \(2^{k-1}\).
  
 For sharpness, recursively use \(U x U\) with \(U\) complete at one lower order, starting with a permutation at order one. At each recursive level the designated next rare letter must appear once in every region forced by previous rare letters. Splitting at those occurrences forces the remaining labels in every final region. This yields and proves coordinatewise minimality of capacities \(1,2,\ldots,2^{k-2}\), followed by \(2^{k-1}\) for each other label. At \(k=1\) every count is one.
 \end{proof}
+
+For a small instance, take \(k=3\) and letters \(x,y,z\). The word below shows the two recursive splits; its counts in the order \(x,y,z\) are \(1,2,4\).
+\[
+      \underbrace{z\,y\,z}_{\text{both orders of }y,z}
+      \quad x\quad
+      \underbrace{z\,y\,z}_{\text{both orders of }y,z}.
+\]
+The two sides allow either order of \(y,z\) before or after \(x\), and also allow one letter on each side of \(x\).
  
-More generally, choose \(r<k\) designated letters each capped at \(r\). On their projection, any universal ordering of these letters split by a high-letter demand gives a worst-endpoint interval in the designated skeleton. Each such interval in the original word contains a \((k-r)\)-complete region on the other labels. If a disjoint interval packing had size at most \(r\), stabbing would give a universal word on \(r+1\) labels with all counts at most \(r\), contradicting the maximum-frequency lemma. Hence feasibility requires the high capacity vector to dominate a sum of \(r+1\) feasible order-\((k-r)\) vectors. This condition is sufficient: interleave those \(r+1\) high words with \(r\) permutations of the designated letters. A target with \(s\) designated requests has \(s+1\) high runs. A run of length \(d\) can be divided among \(\max(1,\lceil d/(k-r)\rceil)\) successive high blocks. The required number of extra blocks is at most \(r-s\): if any run exceeds \(k-r\), the sum of all its excesses and those of the other long runs is at most \(k-s-(k-r)=r-s\). Allow a designated permutation between each two runs. For positive costs, requiring exactly \(r\) copies of each designated letter therefore gives the exact cost equal to the designated costs times \(r\), plus \(r+1\) times the unrestricted optimum on the remaining letters at order \(k-r\). Section~\ref{sec:structural} gives the complete low-order profile classifications and their finite replay.
+\textbf{Necessary condition.} More generally, choose \(r<k\) designated letters each capped at \(r\). On their projection, any universal ordering of these letters split by a high-letter demand gives a worst-endpoint interval in the designated skeleton. Each such interval in the original word contains a \((k-r)\)-complete region on the other labels. If a disjoint interval packing had size at most \(r\), stabbing would give a universal word on \(r+1\) labels with all counts at most \(r\), contradicting the maximum-frequency lemma. Hence feasibility requires the high capacity vector to dominate a sum of \(r+1\) feasible order-\((k-r)\) vectors.
+
+\textbf{Sufficient construction.} Interleave those \(r+1\) high words with \(r\) permutations of the designated letters. A target with \(s\) designated requests has \(s+1\) high runs. A run of length \(d\) can be divided among \(\max(1,\lceil d/(k-r)\rceil)\) successive high blocks. The required number of extra blocks is at most \(r-s\): if any run exceeds \(k-r\), the sum of all its excesses and those of the other long runs is at most \(k-s-(k-r)=r-s\). Allow a designated permutation between each two runs.
+
+For positive costs, requiring exactly \(r\) copies of each designated letter therefore gives the exact cost equal to the designated costs times \(r\), plus \(r+1\) times the unrestricted optimum on the remaining letters at order \(k-r\). Section~\ref{sec:structural} gives the complete low-order profile classifications and their finite replay.
 
 \section{Fixed-order templates and explicit stabilization}
 Let a template contain \(k\) copies of a dummy \(X\) and \(e\le k-1\) exceptional labels each occurring fewer than \(k\) times. Validity means containing every order-\(k\) pattern with distinct exceptional labels and any number of repeated \(X\)'s. If \(M\) is the exceptional length, define \(\Delta_k\) to be the maximum of \(ke-M\) over valid templates. Expanding each dummy to a permutation of all ordinary labels gives a \(k\)-complete word and length \(kn-(ke-M)\).
@@ -148,6 +200,7 @@ Let a template contain \(k\) copies of a dummy \(X\) and \(e\le k-1\) exceptiona
 The converse uses identical gap-count vectors. Keep the exceptional skeleton and a class of ordinary labels having the same counts in each of its \(M+1\) gaps. To test a template pattern, replace each dummy by the unused ordinary label with latest greedy next occurrence. Failure would contradict completeness when there are at least \(k\) labels in the class. In each span between successive matched exceptional occurrences, the last selected ordinary label has at least as many occurrences as there are consecutive dummy requests: every earlier matched request consumes at least one of its occurrences. The span comprises whole skeleton gaps. The common counts thus give an embedding in the collapsed template. This argument claims whole-span capacity, not a match in each individual gap.
 
 A shortest word has length at most \(kn\). At most \(k-1\) labels have count below \(k\), with total deficit at most \((k-1)^2\); total surplus is no larger. At least \(n-k(k-1)\) labels have count exactly \(k\). Keep only the low-frequency exceptional labels and the exactly-\(k\) group. The exceptional skeleton has length at most \((k-1)^2\), so there are at most \(\binom{(k-1)^2+k}{k}\) gap types for a normal label.
+\Needspace{16\baselineskip}
 \begin{theorem}[Eventual linear law with explicit cutoff]
 For \(k\ge2\) and
 \[
@@ -158,7 +211,7 @@ one has \(g(n,k)=kn-\Delta_k\). The bound is sufficient, not necessarily the fir
 \begin{proof}
 The pigeonhole principle gives at least \(k\) labels in a single gap class, and the previous argument obtains a valid template. Expansion to all normal and formerly high-frequency labels would reduce length if the original optimal word had a high label. Thus its deficit is realized by this template, while expansion of any valid template gives the reverse inequality. Order one has \(g(n,1)=n\).
 \end{proof}
-The cutoff for \(k=3,4,5\) is respectively \(77,2158,81417\). Deleting a label occurring at least \(k\) times gives \(g(n,k)\ge f(k)+k(n-k)\); orders one and two are elementary, Savage meets it at orders \(3,\ldots,8\), and Zălinescu meets it at order ten \cite{savage,zal}. These stable deficits are respectively \(0,1,2,4,6,8,10,12,17\). For \(k=9\), \(9n-15\le g(n,9)\le9n-14\); hence \(\Delta_9\in\{14,15\}\), unresolved. The sufficient cutoff grows with \(k\) and does not permit substitution \(k=n\).
+The cutoff for \(k=3,4,5\) is respectively \(77,2158,81417\). Deleting a label occurring at least \(k\) times gives \(g(n,k)\ge f(k)+k(n-k)\); orders one and two are elementary, Savage meets it at orders \(3,\ldots,8\), and Zălinescu meets it at order ten \cite{savage,zal}. For \(k=1,2,\ldots,8,10\), the respective stable deficits are \(0,1,2,4,6,8,10,12,17\). For \(k=9\), \(9n-15\le g(n,9)\le9n-14\); hence \(\Delta_9\in\{14,15\}\), unresolved. The sufficient cutoff grows with \(k\) and does not permit substitution \(k=n\).
 
 \paragraph{Finite prefix for arbitrary capacities.}
 Cap every entry at \(C=2^{k-1}\) and sort. Set \(M_b=\sum_{a<b}a(T_a-1)\), \(T_b=(k-1)\binom{M_b+b}{b}+1\), and \(B=\max(k,1+\sum_{b=1}^{C}(T_b-1))\). Above length \(B\), feasibility is equivalent to feasibility of the first \(B\) entries. Necessity follows by erasing the other labels. For sufficiency choose the smallest \(b\) appearing at least \(T_b\) times in the prefix, keep all smaller-capacity labels as the exceptional skeleton, and pad selected counts to the indicated capacities. By pigeonholing, obtain a valid template with \(b\) dummy copies and expand it to all remaining labels, each of capacity at least \(b\). Thus the sorted Pareto profiles at \(n\ge B\) are the profiles at size \(B\), extended by copies of their largest entry. Positive weighted optima follow by pairing low capacities with high costs and minimizing over that finite set.
@@ -189,6 +242,24 @@ Let $\mathcal B=\{S\subseteq A: |S|\le k\}$ and let $r$ be the rank in an arbitr
 I_x(S)=\bigl(r(S\setminus\{x\}),r(S)\bigr].
 \]
 Write $\nu_x(r)$ for the largest number of pairwise disjoint intervals of color $x$. Intervals of one color admit a minimum hitting set of this cardinality: choose the smallest available right endpoint and remove the intervals hit, repeating until none remain. The intervals responsible for the chosen endpoints are disjoint, proving optimality.
+
+For example, order the sets as \(\varnothing,\{a\},\{b\},\{a,b\}\), with ranks \(0,1,2,3\). Figure~\ref{fig:completion-intervals} applies the endpoint rule to this single order.
+
+\begin{figure}[htbp]
+\centering
+\renewcommand{\arraystretch}{1.15}
+\begin{tabular}{llll}
+\hline
+Letter & Singleton interval & Pair interval & Chosen ranks\\
+\hline
+\(a\) & \((0,1]\) & \((2,3]\) & \(1,3\)\\
+\(b\) & \((0,2]\) & \((1,3]\) & \(2\)\\
+\hline
+\end{tabular}
+\caption{Completion intervals for two letters. The intervals for \(a\) are disjoint; both intervals for \(b\) contain rank \(2\). Reading the choices by rank gives \(aba\), which contains both \(ab\) and \(ba\).}
+\label{fig:completion-intervals}
+\end{figure}
+\Needspace{11\baselineskip}
 \begin{theorem}[Weighted interval representation]
 For positive letter weights $w_x$, the minimum weight of a $k$-complete word is
 \[
@@ -206,6 +277,8 @@ The outer optimization still ranges over all linear extensions. No restriction t
 \Needspace{17\baselineskip}
 \subsection{Exact continuation states}
 For a prefix $P$, form $D(P)$ from the nonempty unmatched tails of greedy embeddings of all length-$k$ targets, closing under nonempty subsequences. A suffix completes $P$ exactly when it contains every member of $D(P)$.
+
+For \(k=2\) on \(\{a,b\}\), after reading prefix \(a\) the two targets \(ab\) and \(ba\) still need \(b\) and \(ba\), respectively. The closure is \(\{a,b,ba\}\). After reading \(b\) to make the prefix \(ab\), only \(a\) is still required: the first target is finished and the second waits for its last letter.
 \begin{theorem}[Pointed residual update and exact dominance]
 For $a\in S\subseteq A$ with $|S|\le k$, the orders of $S$ starting in $a$ are either all in $D(P)$ or all absent. Let $D_a(S)$ denote their common membership. On reading $x$,
 \[
@@ -224,6 +297,22 @@ If $C_Q(a,S)$ means all $a$-initial orders of $S$ occur in $Q$, then $PQ$ is com
 \Needspace{5\baselineskip}
 \subsection{Forced middle fragments}
 For fixed ends $P,Q$, let $i$ be the length of the longest prefix of a target that embeds in $P$, and $j$ the least index such that its suffix after $j$ letters embeds in $Q$. Define the forced fragment to be target positions $i+1,\ldots,j$ if $j>i$, empty otherwise.
+
+In Fig.~\ref{fig:forced-fragment}, \(P=ba\) supplies just the first target letter, while \(Q=ed\) supplies just the last. The order \(ab\) does not occur in \(P\), and \(de\) does not occur in \(Q\); hence neither side can enter the middle fragment.
+
+\begin{figure}[htbp]
+\centering
+\[
+  \begin{array}{c@{\quad}c@{\quad}c}
+   \text{prefix in }P & \text{required in }M & \text{suffix in }Q\\[0.4em]
+   a                 & \boxed{b\ c\ d}      & e\\[-0.1em]
+   i=1               &                      & j=4
+  \end{array}
+\]
+\caption{The forced fragment for target \(abcde\) with fixed ends \(ba\) and \(ed\). The figure concerns one target, not a certificate for every order.}
+\label{fig:forced-fragment}
+\end{figure}
+\Needspace{12\baselineskip}
 \begin{theorem}[Exact bridge demand and rank]
 A middle word $M$ makes $PMQ$ $k$-complete exactly when it contains every nonempty forced fragment. Let $h$ be the least sum $|S|+|T|$ for disjoint sets on which $P,Q$, respectively, miss an order, with $h=+\infty$ when none exist. If $h\le k$, the largest forced-fragment size is $k-h+2$. If $h>k$, it is at most one.
 \end{theorem}
@@ -236,6 +325,7 @@ For demands of length at most two, put an arc $a\to b$ for each required pair an
 \subsection{Disjoint local obstructions and shared capacities}
 Let $W$ have a fixed skeleton of designated letters, with gaps containing only the other letters. Choose a target by alternating distinct designated letters with ordered disjoint groups of other letters. If a target is missing, its greedy run gives the last matched occurrence of each designated letter and a terminal failure. When the run skips earlier copies of the next designated letter, the intervening ordered group of other letters is absent from the projection up to the last skipped copy. At a terminal failure the analogous missing group is checked up to the last possible copy, or in the full suffix for a failure on the other letters alone. These checked intervals are disjoint along the run. Conversely, prescribe such successive occurrences and use disjoint missing groups as certificates of the skips and final failure. Greedy matching can only be at or after the prescribed position, or fail sooner, so the resulting target is missing. For a test with fewer than $k$ distinct letters, extending the target by fresh letters preserves failure. It follows that one can express a missing target by a directed path through designated-letter occurrences and disjoint missing sets in the associated regions.
 
+\Needspace{16\baselineskip}
 \begin{proposition}[One Hall test for a tuple of forbidden capacities]
 In region $i$ let $c_i(a)$ count actual occurrences of label $a$. Let $v_{i,1}\le\cdots\le v_{i,d_i}$ be capacities known to be infeasible for all orders on $d_i$ labels. If the total number of slots fits the path's remaining target length, a forbidden disjoint choice of labels exists exactly when the graph
 \[
@@ -251,6 +341,16 @@ where $m$ is the number of available nondesignated labels.
 \begin{proof}
 A matching chooses actual disjoint sets whose observed capacities are dominated by the infeasible profiles. This guarantees a missing order in each region; otherwise its counts could be padded to attain the impossible capacity. The converse concerns the same specified capacity witnesses and just reads their matching. Within a region the slot neighborhoods are nested. Any Hall-deficient subset can be enlarged to the prefixes ending at its largest chosen threshold in each region, without adding neighbors. Taking the complement of the union of those neighborhoods gives the inequality.
 \end{proof}
+
+For thresholds \(0,1\) in one region, let three candidate labels have counts \(c_i(a)=0,c_i(b)=1,c_i(c)=2\). The two neighborhoods are nested, but the labels assigned to the two slots still have to be distinct:
+\[
+  \begin{array}{c|ccc|l}
+   \text{threshold} & a & b & c & \text{one matching}\\ \hline
+   0 & \text{yes} & \text{no} & \text{no} & a\\
+   1 & \text{yes} & \text{yes} & \text{no} & b
+  \end{array}
+\]
+Assigning \(a\) to both slots would meet the two inequalities separately, but would not give a matching.
 Passing the capacity checks cannot certify universality: an ordering can fail even with a feasible budget. To combine several projections of one candidate, each region must use counts of the same original labels, not independently chosen frequency profiles.
 
 \Needspace{13\baselineskip}
@@ -261,6 +361,7 @@ Suppose for every disjoint pair $S,T$ of total size $d$ the left word $P$ contai
 \begin{proof}
 If orders on disjoint $S,T$ of size sum $d-a-b$ were missing after removal, pick disjoint extra $a$ and $b$ labels outside $S\cup T$ from the original alphabet. Prepend a missing order of the first extra set to the left obstruction. It cannot finish in the removed initial block and leave the left obstruction present. Append a missing order of the second extra set to the right obstruction and argue in reverse. This contradicts the condition for size sum $d$.
 \end{proof}
+\Needspace{10\baselineskip}
 \begin{lemma}[Exact residual completion of a fixed prefix]
 For full permutations, let a minimal absent word of $A$ mean a missing distinct-letter order every proper subsequence of which occurs. A concatenation $AK$ is universal exactly when for each minimal absent word $u a$ of $A$, $K$ contains $a$ followed by every order of the complement of the support of $u a$.
 \end{lemma}

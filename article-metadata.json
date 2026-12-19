@@ -56,38 +56,38 @@
       {
         "number": 2,
         "title": "Product under group compression",
-        "page": 5,
-        "pdf_target": "Permutation-Universal-Words.pdf#page=5"
+        "page": 6,
+        "pdf_target": "Permutation-Universal-Words.pdf#page=6"
       },
       {
         "number": 3,
         "title": "Uniform sharp frequency cap",
-        "page": 6,
+        "page": 7,
         "pdf_target": "Permutation-Universal-Words.pdf#page=6"
       },
       {
         "number": 4,
         "title": "Eventual linear law with explicit cutoff",
-        "page": 7,
-        "pdf_target": "Permutation-Universal-Words.pdf#page=7"
+        "page": 8,
+        "pdf_target": "Permutation-Universal-Words.pdf#page=8"
       },
       {
         "number": 5,
         "title": "Weighted interval representation",
-        "page": 9,
+        "page": 10,
         "pdf_target": "Permutation-Universal-Words.pdf#page=9"
       },
       {
         "number": 6,
         "title": "Pointed residual update and exact dominance",
-        "page": 10,
+        "page": 11,
         "pdf_target": "Permutation-Universal-Words.pdf#page=10"
       },
       {
         "number": 7,
         "title": "Exact bridge demand and rank",
-        "page": 10,
-        "pdf_target": "Permutation-Universal-Words.pdf#page=10"
+        "page": 12,
+        "pdf_target": "Permutation-Universal-Words.pdf#page=11"
       }
     ]
   },
